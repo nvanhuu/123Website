@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio Khánh Vy</title>
+<meta name="claude:search" content="Website cá nhân một trang của Khánh Vy, trưởng nhóm marketing. Gồm thành tích có số liệu, dự án, kỹ năng và email liên hệ. Tông đỏ, trắng, đen.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#fff;--fg:#141414;--muted:#555;--soft:#f5f4f4;--line:#e3e0e0;--red:#d0101b;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111;--fg:#f4f4f4;--muted:#bbb;--soft:#1c1c1c;--line:#333;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111;--fg:#f4f4f4;--muted:#bbb;--soft:#1c1c1c;--line:#333;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif}
+.in{max-width:860px;margin:0 auto;padding-block:48px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+header{background:var(--red);color:var(--on)}
+.kv{width:88px;height:88px;border-radius:50%;background:var(--on);color:var(--red);display:grid;place-items:center;font-weight:800;font-size:30px}
+h1{font-size:clamp(40px,11vw,72px);line-height:1.1;margin:24px 0 8px;font-weight:800}
+header p{margin:0;max-width:34em;font-size:18px}
+h2{font-size:24px;margin:0 0 20px;font-weight:800}
+h2::before{content:"";display:block;width:32px;height:4px;background:var(--red);margin-bottom:12px}
+h3{margin:0 0 12px;font-size:19px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.box{background:var(--soft);padding:24px}
+.num{font-size:40px;font-weight:800;color:var(--red);line-height:1.2;display:block}
+dl{margin:0}dt{font-weight:600;margin-top:10px}dd{margin:0;color:var(--muted)}
+ul{padding:0;margin:0 0 20px;list-style:none}
+li{border-bottom:1px solid var(--line);padding:12px 0;font-weight:600}
+.tools{color:var(--muted);margin:0}
+footer{background:#141414;color:#fff}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:14px 28px}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.mail{user-select:all;overflow-wrap:anywhere}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+.kv,.box,.btn{transition:transform .2s ease}
+.kv:hover,.box:hover,.btn:hover{transform:scale(1.05)}
+}
+.art{display:block;width:100%;max-width:420px;height:auto;margin-top:32px}
+header .in{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"kv art" "name name" "intro intro";column-gap:16px;align-items:center}
+header .kv{grid-area:kv}header h1{grid-area:name}header p{grid-area:intro}
+header .art{grid-area:art;justify-self:end;margin-top:0;max-width:300px}
+@media (min-width:700px){header .in{grid-template-columns:minmax(0,1fr) 320px;grid-template-areas:"kv art" "name art" "intro art";column-gap:32px}header .kv{justify-self:start}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div class="kv" aria-hidden="true">KV</div>
+<h1>Khánh Vy</h1>
+<p>Trưởng nhóm marketing ở Đồi Mây, 5 năm làm marketing. Hiện làm việc với trà, mật ong và hộp quà đặc sản.</p>
+<svg class="art" viewBox="0 0 320 180" role="img" aria-label="Hình minh họa hộp quà, ấm trà và hũ mật ong">
+<circle cx="262" cy="42" r="28" fill="#ffd36b"/>
+<ellipse cx="160" cy="164" rx="150" ry="10" fill="#8f0a12"/>
+<rect x="26" y="88" width="104" height="74" fill="#fff4df"/><rect x="18" y="70" width="120" height="22" fill="#ffd36b"/>
+<rect x="70" y="70" width="16" height="92" fill="#d0101b"/>
+<path d="M78 70C52 66 46 40 62 40c10 0 16 16 16 30c0-14 6-30 16-30c16 0 10 26-16 30z" fill="none" stroke="#ffd36b" stroke-width="7"/>
+<path d="M150 124q-22-4-24-30l12-3q4 18 16 19z" fill="#fff4df"/>
+<path d="M212 112q30-4 24 20q-5 16-28 14v-10q18 3 19-9q1-9-15-5z" fill="#fff4df"/>
+<ellipse cx="181" cy="132" rx="37" ry="30" fill="#fff4df"/><rect x="161" y="96" width="40" height="10" rx="5" fill="#ffd36b"/><circle cx="181" cy="91" r="6" fill="#ffd36b"/>
+<rect x="244" y="102" width="52" height="60" rx="14" fill="#f2a81d"/><rect x="250" y="90" width="40" height="14" rx="3" fill="#fff4df"/><rect x="252" y="120" width="36" height="22" fill="#fff4df"/>
+</svg>
+</div></header>
+<main>
+<section class="in"><h2>Thành tích</h2><div class="grid">
+<div class="box"><span class="num">169 triệu</span>Hộp quà Trung Thu Trăng Vàng trong quý 3, sản phẩm bán chạy nhất</div>
+<div class="box"><span class="num">+42%</span>Doanh thu tháng 9 so với tháng 8</div>
+<div class="box"><span class="num">20 phút</span>Làm báo cáo bán hàng hàng tuần, trước đây mất 3 tiếng</div>
+</div></section>
+<section class="in" style="padding-top:0"><h2>Dự án tiêu biểu</h2><div class="grid">
+<article class="box"><h3>Hộp quà Trung Thu Trăng Vàng</h3><dl>
+<dt>Vấn đề</dt><dd>Doanh số không như mong muốn.</dd>
+<dt>Đã làm</dt><dd>Tăng chi phí quảng cáo trên Facebook, YouTube, TikTok và chọn lại nhóm khách hàng.</dd>
+<dt>Kết quả</dt><dd>Bán được 169 triệu trong quý 3, là sản phẩm bán chạy nhất.</dd></dl></article>
+<article class="box"><h3>Báo cáo bán hàng hàng tuần</h3><dl>
+<dt>Vấn đề</dt><dd>Mỗi lần làm báo cáo mất 3 tiếng.</dd>
+<dt>Đã làm</dt><dd>Dùng Claude Code để làm báo cáo.</dd>
+<dt>Kết quả</dt><dd>Còn 20 phút.</dd></dl></article>
+</div></section>
+<section class="in" style="padding-top:0"><h2>Kỹ năng</h2>
+<ul><li>Chạy quảng cáo</li><li>Viết content</li><li>Thiết kế poster</li></ul>
+<p class="tools">Công cụ: Claude Code, Canva, Photoshop</p></section>
+</main>
+<footer><div class="in"><h2>Liên hệ</h2>
+<p><a class="btn" href="mailto:Khanhvy@gmail.com">Gửi email cho Vy</a></p>
+<p class="mail">Khanhvy@gmail.com</p></div></footer>
+</body>
+</html>
